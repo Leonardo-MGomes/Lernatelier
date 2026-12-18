@@ -165,6 +165,11 @@ So stelle ich sicher, dass ich diesen Techstack wirklich lerne und das Projekt s
 tba
 
 
+### Planung 18.12.2026
+
+- [] Go
+  - [] 
+
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
@@ -174,4 +179,5 @@ Zukunft mit aus dieser Lernperiode?
 Umfang: 100 - 200 Wörter (ungefähr 6 - 12 Sätze)
 -->
 
-...Ihr Text...
+In dieser Lernperiode habe ich sehr viel Neues gelernt. Im Vergleich zur letzten Lernperiode habe ich mir nicht zu viel vorgenommen, sondern habe immer zuerst ein Projekt/Idee fertiggestellt, bevor ich zur nächsten gegangen bin.
+Leider habe ich diese Lernperiode aber gar nicht gut geplant. Wie man oben sieht, habe ich praktisch nie richtig geplant und reflektiert. Ich habe immer das Gefühl, dass mich Planungen einschränken und ich zeit verliere, aber eigentlich weiss ich schon bevor ILA, was ich machen will, was ein bisschen paradox ist.
